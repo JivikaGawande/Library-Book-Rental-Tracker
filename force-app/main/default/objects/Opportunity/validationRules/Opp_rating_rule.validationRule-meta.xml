@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Opp_rating_rule</fullName>
+    <active>true</active>
+    <errorConditionFormula>Rating__c   &gt;  $CustomMetadata.My_custom_metadata__mdt.Ratings.legend__c</errorConditionFormula>
+    <errorDisplayField>Rating__c</errorDisplayField>
+    <errorMessage>you can not rate this opportunitymore than 20.</errorMessage>
+</ValidationRule>
